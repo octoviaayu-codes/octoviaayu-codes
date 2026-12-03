@@ -50,14 +50,6 @@ Mahasiswi **Sistem Informasi** di **Universitas Teknologi Digital Indonesia (UTD
 * **🏪 Sistem Informasi Koperasi Desa (Koperasi F.O.C)** — Aplikasi web berbasis **PHP & MySQL** untuk mendigitalisasi layanan koperasi desa, mulai dari manajemen anggota, simpan pinjam, hingga toko kebutuhan pokok dengan pembayaran QRIS dan cetak nota otomatis.
 * **📊 COVID-19 Provincial Testing Ratio Analysis** — Eksplorasi dan pemodelan data menggunakan **Python (Pandas, Scikit-learn)** untuk klasifikasi dan klasterisasi rasio pengujian COVID-19 antarprovinsi di Indonesia.
 
-<br>
-
-### ✦ Tech Stack & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,java,mysql,mongodb,redis,cassandra,bootstrap,figma,vscode,git&theme=dark&perline=6" alt="Tech Stack" />
-</p>
-
-<br>
 
 ### ✦ Contribution Streak
 <p align="center">
