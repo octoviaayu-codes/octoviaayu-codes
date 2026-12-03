@@ -1,13 +1,11 @@
+<h1 align="center">Hi, I'm Octovia Ayu Pusparani (Ovy) ✨</h1>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=F43F5E&height=250&section=header&text=Octovia%20Ayu%20Pusparani&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20%7C%20Backend%20%7C%20Data&descAlignY=58&descSize=20" alt="Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=24&duration=3000&pause=1000&color=F43F5E&center=true&vCenter=true&width=600&lines=Backend+%26+Data+Analytics+Explorer;Google+Student+Ambassador+2026;Information+Systems+Student+@UTDI" alt="Typing SVG" />
 </div>
 
-<h3 align="center">
-  Hi there! 👋 I'm Ovy, a Backend & Database Enthusiast from Indonesia.
-</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=octoviaayu-codes&color=F43F5E&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=octoviaayu-codes&color=F43F5E&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
@@ -25,7 +23,7 @@
   <a href="https://id.linkedin.com/in/octovia-ayu-pusparani-78b4193b3" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://instagram.com/@octoviaap._" target="_blank">
+  <a href="https://instagram.com/octoviaap._" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
   <a href="mailto:octoviapusparani@gmail.com" target="_blank">
