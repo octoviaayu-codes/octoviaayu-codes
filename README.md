@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>👋 Hi, I'm Octovia Ayu Pusparani (Ovy)</h1>
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=40&section=header" alt="spacer" />
+  <h2>👋 Hi, I'm Octovia Ayu Pusparani (Ovy)</h2>
   <p><strong>Information Systems Student | Backend Developer | Data Enthusiast</strong></p>
   <p>
     <a href="https://id.linkedin.com/in/octovia-ayu-pusparani-78b4193b3" target="_blank">
@@ -17,7 +18,6 @@
 <br>
 
 ### 💻 Meet The Developer
-
 ```json
 {
   "name": "Octovia Ayu Pusparani",
