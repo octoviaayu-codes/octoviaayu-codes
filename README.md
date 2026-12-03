@@ -46,9 +46,9 @@ Mahasiswi **Sistem Informasi** di **Universitas Teknologi Digital Indonesia (UTD
 <br>
 
 ### ✦ Featured Projects
-* **🍪 Sweet Bakery Cookies (Capstone Project)** — Aplikasi *e-commerce* berbasis web dengan **Laravel & Bootstrap 5**, lengkap dengan katalog produk, keranjang belanja, *checkout*, cetak *invoice*, serta *dashboard* admin CRUD.
-* **📊 Provincial COVID-19 Data Mining Analysis** — Klasifikasi dan klasterisasi rasio pengujian provinsi di Indonesia menggunakan algoritma **Decision Tree** di **Google Colab (Python)**.
-* **🗄️ Laundry Relational Database (`dblaundry`)** — Perancangan dan implementasi basis data relasional di **MariaDB** mencakup DDL/DML, *views*, *stored procedures*, *triggers*, dan manajemen hak akses DCL.
+* **🐾 PawCare Shelter — Cat Shelter & Adoption System** — Aplikasi manajemen penampungan dan adopsi kucing berbasis **Laravel & MySQL**, mencakup pengelolaan data kucing, validasi kode microchip (`CHIP-`), manajemen kandang shelter, hingga alur pengajuan adopsi.
+* **🏪 Sistem Informasi Koperasi Desa (Koperasi F.O.C)** — Aplikasi web berbasis **PHP & MySQL** untuk mendigitalisasi layanan koperasi desa, mulai dari manajemen anggota, simpan pinjam, hingga toko kebutuhan pokok dengan pembayaran QRIS dan cetak nota otomatis.
+* **📊 COVID-19 Provincial Testing Ratio Analysis** — Eksplorasi dan pemodelan data menggunakan **Python (Pandas, Scikit-learn)** untuk klasifikasi dan klasterisasi rasio pengujian COVID-19 antarprovinsi di Indonesia.
 
 <br>
 
