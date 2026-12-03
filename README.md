@@ -1,6 +1,6 @@
-<!-- HEADER SLEEK DARK CARD -->
+<!-- HEADER SOFT PINK CARD -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1E1B2E&height=170&section=header&text=OCTOVIA%20AYU%20PUSPARANI&fontSize=36&fontColor=F43F5E&fontAlignY=42&desc=Information%20Systems%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Backend%20Dev&descAlignY=68&descSize=16&descColor=E2E8F0" width="100%" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFE4E6,100:FBCFE8&height=170&section=header&text=OCTOVIA%20AYU%20PUSPARANI&fontSize=36&fontColor=1E1B2E&fontAlignY=42&desc=Information%20Systems%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Backend%20Dev&descAlignY=68&descSize=16&descColor=9F1239" width="100%" alt="Banner" />
 </div>
 
 <p align="center">
